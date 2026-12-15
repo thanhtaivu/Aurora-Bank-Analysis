@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Office temp files (created while an Excel/Word file is open)
+~$*
+
+# Temp files
+*.tmp
+
+# Power BI Project (.pbip) local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

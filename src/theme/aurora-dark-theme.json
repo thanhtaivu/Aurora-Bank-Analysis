@@ -1,0 +1,29 @@
+{
+  "name": "Aurora Bank Dark",
+  "dataColors": ["#2DD4BF", "#A3B0C2", "#56657A", "#283445", "#F59E0B", "#EF4444", "#22C55E"],
+  "background": "#060A10",
+  "foreground": "#EEF3F8",
+  "tableAccent": "#2DD4BF",
+  "good": "#22C55E",
+  "neutral": "#F59E0B",
+  "bad": "#EF4444",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 22, "color": "#EEF3F8" },
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#EEF3F8" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#EEF3F8" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#A3B0C2" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+      "background": [{ "show": true, "color": { "solid": { "color": "#060A10" } }, "transparency": 0 }],
+      "border": [{ "show": true, "color": { "solid": { "color": "#1F2A38" } }, "radius": 10 }],
+      "title": [{ "show": true, "fontColor": { "solid": { "color": "#EEF3F8" } }, "fontSize": 13 }],
+      "subTitle": [{ "show": true, "fontColor": { "solid": { "color": "#8A97A8" } }, "fontSize": 10 }],
+      "padding": [{ "top": 10, "bottom": 10, "left": 12, "right": 12 }]
+    } },
+    "page": { "*": {
+      "background": [{ "color": { "solid": { "color": "#0B1119" } }, "transparency": 0 }],
+      "outspace": [{ "color": { "solid": { "color": "#05080D" } }, "transparency": 0 }]
+    } }
+  }
+}
